@@ -4,11 +4,12 @@
 
 Why the results are misleading:
 
-(i) Many comments are repeated across the train, validation and test files. 362 of the 1,586 test rows (about 23%) are also in train, so the test score would look better than it should.
+(i)The default loader, load_dataset("khondoker/SentNoB"), joins the three files into one train split.
+(ii) Many comments are repeated across the train, validation and test files. 362 of the 1,586 test rows (about 23%) are also in train, so the test score would look better than it should.
 
-(ii) 118 train comments have more than one label.
+(iii) 118 train comments have more than one label.
 
-Fix: I used the split files directly (Train.csv, Val.csv and Test.csv). I checked for missing data in train and validation and found none. I normalized the text first, because it showed more repeats (542 before, 1,342 after). Then I removed comments with mixed labels, kept one copy of each repeat and removed from train and validation anything found in test. I also removed from train anything found in validation. The test set was not changed.
+Fix: The default loader wasnt used instead i loaded train,val,test seperately. I checked for missing data in train and validation and found none. I normalized the text first, because it showed more repeats (542 before, 1,342 after). Then I removed comments with mixed labels, kept one copy of each repeat and removed from train and validation anything found in test. I also removed from train anything found in validation. The test set was not changed.
 
 | Rows | Train | Val | Test |
 |---|---|---|---|
