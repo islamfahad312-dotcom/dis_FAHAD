@@ -1,0 +1,139 @@
+{
+  "chosen_T": 1,
+  "temperature_search_val_macro_f1": {
+    "1": 0.6611782858670945,
+    "2": 0.6571450951261107,
+    "4": 0.6596448584346587,
+    "8": 0.6583086407346014
+  },
+  "runs": {
+    "teacher": {
+      "val_macro_f1": 0.6939377429829251,
+      "test_macro_f1": 0.6778047604104924
+    },
+    "S1_seed0": {
+      "val_macro_f1": 0.6607168398954512,
+      "test_macro_f1": 0.6525290895834693
+    },
+    "S1_seed1": {
+      "val_macro_f1": 0.6673079288212668,
+      "test_macro_f1": 0.6497469998689325
+    },
+    "S1_seed2": {
+      "val_macro_f1": 0.6594717814215305,
+      "test_macro_f1": 0.6406319583593365
+    },
+    "S2_seed0": {
+      "val_macro_f1": 0.653665900751354,
+      "test_macro_f1": 0.6445364903216277
+    },
+    "S2_seed1": {
+      "val_macro_f1": 0.6615403933421242,
+      "test_macro_f1": 0.651041545887515
+    },
+    "S2_seed2": {
+      "val_macro_f1": 0.645295776717941,
+      "test_macro_f1": 0.6492308892535904
+    },
+    "S3_seed0": {
+      "val_macro_f1": 0.6611782858670945,
+      "test_macro_f1": 0.6497250255673878
+    },
+    "S3_seed1": {
+      "val_macro_f1": 0.6572118964057251,
+      "test_macro_f1": 0.6527208561307729
+    },
+    "S3_seed2": {
+      "val_macro_f1": 0.653008950578914,
+      "test_macro_f1": 0.6538107406822006
+    },
+    "S4_seed0": {
+      "val_macro_f1": 0.6551452130675445,
+      "test_macro_f1": 0.6487338145523344
+    },
+    "S4_seed1": {
+      "val_macro_f1": 0.6570952807661062,
+      "test_macro_f1": 0.6537806859748564
+    },
+    "S4_seed2": {
+      "val_macro_f1": 0.6588996872466745,
+      "test_macro_f1": 0.6569352925280796
+    }
+  },
+  "summary": [
+    {
+      "model": "teacher",
+      "runs": 1,
+      "test_macro_f1_mean": 0.6778047604104924,
+      "test_macro_f1_std": null,
+      "parameters": 110619651,
+      "cpu_latency_ms": 79.04519950000122
+    },
+    {
+      "model": "S1",
+      "runs": 3,
+      "test_macro_f1_mean": 0.6476360159372462,
+      "test_macro_f1_std": 0.006223152152321009,
+      "parameters": 13738755,
+      "cpu_latency_ms": 18.874169500008975
+    },
+    {
+      "model": "S2",
+      "runs": 3,
+      "test_macro_f1_mean": 0.6482696418209111,
+      "test_macro_f1_std": 0.0033573701685909686,
+      "parameters": 13738755,
+      "cpu_latency_ms": 18.25306500006718
+    },
+    {
+      "model": "S3",
+      "runs": 3,
+      "test_macro_f1_mean": 0.6520855407934537,
+      "test_macro_f1_std": 0.0021156526612908827,
+      "parameters": 13738755,
+      "cpu_latency_ms": 18.542709499911325
+    },
+    {
+      "model": "S4",
+      "runs": 3,
+      "test_macro_f1_mean": 0.6531499310184234,
+      "test_macro_f1_std": 0.004136961337498457,
+      "parameters": 13738755,
+      "cpu_latency_ms": 18.273936000014146
+    }
+  ],
+  "test_gaps_by_seed": {
+    "S2-S1": [
+      -0.007992599261841593,
+      0.0012945460185824764,
+      0.008598930894253898
+    ],
+    "S4-S2": [
+      0.004197324230706623,
+      0.0027391400873414407,
+      0.00770440327448918
+    ],
+    "S3-S4": [
+      0.0009912110150533948,
+      -0.001059829844083482,
+      -0.003124551845879009
+    ],
+    "S3-S1": [
+      -0.0028040640160815755,
+      0.002973856261840435,
+      0.013178782322864069
+    ]
+  },
+  "std": "sample standard deviation (ddof=1) over 3 seeds",
+  "latency": {
+    "batch_size": 1,
+    "comments": 100,
+    "statistic": "median, tokenizer included",
+    "cpu_threads": 2,
+    "cpu": "x86_64"
+  },
+  "versions": {
+    "torch": "2.11.0+cpu",
+    "transformers": "5.20.2"
+  }
+}
